@@ -1,0 +1,143 @@
+{
+  "Services": [
+    {
+      "Id": "1",
+      "Image": "/assets/plumberHome.jpeg",
+      "Title": "Plumbing Installation",
+      "Description": "Reliable plumbing installation for pipes, taps, sinks, and other home fixtures."
+    },
+    {
+      "Id": "2",
+      "Image": "/assets/Labours-Home.avif",
+      "Title": "Interior and Exterior House Painting",
+      "Description": "Refresh your home with professional interior and exterior painting for a clean, lasting finish."
+    },
+    {
+      "Id": "3",
+      "Image": "/assets/Solar-image.png",
+      "Title": "Solar Installation",
+      "Description": "Professional solar panel installation to help power your home with clean, renewable energy."
+    },
+    {
+      "Id": "4",
+      "Image": "/assets/Welding.webp",
+      "Title": "Welding and Metal Fabrication",
+      "Description": "Custom welding, metal fabrication, and repair for gates, roof,railings, frames, and more."
+    },
+    {
+      "Id": "5",
+      "Image": "/assets/Electrician.webp",
+      "Title": "Electrical Installation",
+      "Description": "Installing lights, switches, sockets, and wiring."
+    },
+    {
+      "Id": "6",
+      "Image": "/assets/Carpenter.webp",
+      "Title": "Carpentry and Furniture Repair",
+      "Description": "Repairing doors, cabinets, shelves, and furniture."
+    }
+  ],
+  "Works": [
+    {
+      "Id": "1",
+      "Title": "Affordable Repair Services",
+      "Image": "/assets/Carpenter.webp",
+      "Description": "Reliable home repairs at affordable prices."
+    },
+    {
+      "Id": "2",
+      "Title": "Water Heater Installation",
+      "Image": "/assets/water-heater.jpg",
+      "Description": "Professional water heater installation and repair."
+    },
+    {
+      "Id": "3",
+      "Title": "Expert Handyman Services",
+      "Image": "/assets/handyman.jpg",
+      "Description": "Expert assistance for your home maintenance needs."
+    },
+    {
+      "Id": "4",
+      "Title": "House Painting Services",
+      "Image": "/assets/painting.jpg",
+      "Description": "Professional interior and exterior house painting."
+    },
+    {
+      "Id": "5",
+      "Title": "Home Renovation",
+      "Image": "/assets/renovation.jpg",
+      "Description": "Modern renovation services for your home."
+    },
+    {
+      "Id": "6",
+      "Title": "Interior Improvements",
+      "Image": "/assets/interior.jpg",
+      "Description": "Beautiful and comfortable interior upgrades."
+    }
+  ],
+  "Testimonials": [
+    {
+      "Id": "1",
+      "Image": "/assets/client1.jpg",
+      "Quote": "The service was reliable and professional.",
+      "Rating": 5,
+      "Name": "Carolyn Willms",
+      "Role": "Global Accountability Officer"
+    },
+    {
+      "Id": "2",
+      "Image": "/assets/client2.jpg",
+      "Quote": "The team completed the work on time.",
+      "Rating": 5,
+      "Name": "Alex Morgan",
+      "Role": "Homeowner"
+    }
+  ],
+  "Blogs": [
+    {
+      "id": "1",
+      "image": "/assets/roof-blog.jpg",
+      "category": "Rooftop",
+      "readTime": "3 min Read",
+      "date": "05 Jan",
+      "title": "How to Make Your Home More Sustainable",
+      "description": "Simple ideas to make your home more sustainable."
+    },
+    {
+      "id": "2",
+      "image": "/assets/plumbing-blog.jpg",
+      "category": "Plumbing",
+      "readTime": "3 min Read",
+      "date": "15 Jan",
+      "title": "Your Guide to Sustainable Home Improvement",
+      "description": "Useful tips for improving your home."
+    },
+    {
+      "id": "3",
+      "image": "/assets/cleaning-blog.jpg",
+      "category": "Home Service",
+      "readTime": "3 min Read",
+      "date": "06 Feb",
+      "title": "Sustainable Handyman Solutions for a Greener Home",
+      "description": "Home service ideas for comfortable living."
+    },
+    {
+      "id": "4",
+      "image": "/assets/painting-blog.jpg",
+      "category": "Painting",
+      "readTime": "4 min Read",
+      "date": "12 Feb",
+      "title": "Choosing the Right Paint for Your Home",
+      "description": "Learn how to choose paint for different rooms."
+    },
+    {
+      "id": "5",
+      "image": "/assets/electrical-blog.jpg",
+      "category": "Electrical",
+      "readTime": "5 min Read",
+      "date": "20 Feb",
+      "title": "Simple Ways to Save Electricity",
+      "description": "Helpful ways to reduce electricity use at home."
+    }
+  ]
+}
